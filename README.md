@@ -61,18 +61,6 @@
 
 ---
 
-### 🚧 Current Projects
-
-| Project | Description | Status |
-|--------|-------------|--------|
-| 🌐 Web App | Full-stack web application using Spring Boot & HTML/CSS | 🔨 In Progress |
-| ☁️ API Deployment | Deployed REST API & MySQL database on Azure | ✅ Done |
-| 🖥️ Desktop App | Java-based desktop application | 🔨 In Progress |
-| 🔍 RE Lab | Reverse engineering practice with Ghidra & Assembly | 🔁 Ongoing |
-| 📱 Android | Android app development experiments | 🌱 Learning |
-
----
-
 ### 📬 Contact
 
 <p align="center">
